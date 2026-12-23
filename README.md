@@ -2,7 +2,7 @@
 
 **Pushti Shah** · Business analysis case study · Tableau and Excel
 
-[Download the Tableau workbook](tableau/ASOS_Returns_Analysis_and_Impact_Simulator.twbx) · [Read the report](report/ASOS_Returns_Analysis.pdf) · [Download the 25-second walkthrough](tableau/dashboard-walkthrough.mov) · [Explore the Excel data](analysis/ASOS_GraphReturns.xlsx) · [Compare 21 scenarios](analysis/scenarios.csv)
+[Download the Tableau workbook](ASOS_Returns_Analysis_and_Impact_Simulator.twbx) · [Read the report](ASOS_Returns_Analysis.pdf) · [Download the 25-second walkthrough](dashboard-walkthrough.mov) · [Download the Excel analysis](ASOS_GraphReturns.xlsx) · [Compare 21 scenarios](scenarios.csv)
 
 ## Which product should the team investigate first?
 
@@ -16,9 +16,13 @@ If the goal is to reduce the number of items staff process, **start with Product
 
 Each row models a separate intervention at constant purchase volume. If costs are comparable, Product B would need a reduction of about **10.03%** to match a 5% reduction in Product J.
 
+## Excel analysis
+
+I built four PivotTables to compare returns by **product type**, **brand**, **price band** and **shipping group**. Start on the **Review** sheet for overall figures, then open the four analysis sheets to compare each group’s return volume and rate. The **Groups** sheet contains the underlying data, and **Sources** documents its origin and coverage.
+
 ## Explore the dashboards
 
-Open the packaged workbook in Tableau. It includes the data extract and a copy of the grouped Excel file. Use the navigation bar to switch views. To explore a product, select its bar in the cumulative contribution chart on **Return Drivers** and inspect the updated brand breakdown and heatmap. Clear the selection before comparing other products.
+Open the packaged workbook in Tableau. It includes the data extract and a copy of the grouped data. Use the navigation bar to switch views. To explore a product, select its bar in the cumulative contribution chart on **Return Drivers** and inspect the updated brand breakdown and heatmap. Clear the selection before comparing other products.
 
 In **Impact Simulator**, move the slider from 5% to 7%. The estimated number of avoided returns rises from 77,630 to 108,682. The simulator applies the same relative reduction across all product groups.
 
@@ -26,13 +30,13 @@ In **Impact Simulator**, move the slider from 5% to 7%. The estimated number of 
 
 The September–November 2021 research sample contains **2,829,499 purchases** and **1,552,593 returns**. The priority matrix compares how often customers returned a product with the volume of returns staff handled.
 
-![Executive overview comparing return rates across price bands and shipping groups, with a product priority matrix](dashboards/executive-overview.png)
+![Executive overview comparing return rates across price bands and shipping groups, with a product priority matrix](executive-overview.png)
 
 ### 2. Return drivers
 
 Product B at £100 and above had the highest observed return rate at **81.66%**. A 5% reduction in that segment would avoid about 230 returns. For Product J in the £15 to under £30 band, the same reduction would avoid about **8,206**. That band alone accounted for 39% of Product J returns.
 
-![Return drivers showing brand volumes, product and price combinations, and cumulative return share](dashboards/return-drivers.png)
+![Return drivers showing brand volumes, product and price combinations, and cumulative return share](return-drivers.png)
 
 ### 3. Impact simulator
 
@@ -46,7 +50,7 @@ The simulator holds purchase volume constant. A 5% reduction takes the return ra
 | 10% | 155,259 | 1,397,334 | 49.38% |
 | 20% | 310,519 | 1,242,074 | 43.90% |
 
-![Impact simulator showing 77,630 fewer returns under a hypothetical 5% reduction](dashboards/impact-simulator.png)
+![Impact simulator showing 77,630 fewer returns under a hypothetical 5% reduction](impact-simulator.png)
 
 **Reading the simulator.** The bar chart subtitle is fixed at the 5% example. For other settings, use the live **Scenario Impact** panel. At 7% it shows a drop of 3.84 percentage points, as seen at 00:22 in the walkthrough.
 
